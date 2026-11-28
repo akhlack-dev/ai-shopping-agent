@@ -6,5 +6,7 @@ services:
     env_file:
       - path: .env
         required: false
+    environment:
+      DB_PATH: /app/resources/store.db
     volumes:
       - ./resources:/app/resources
